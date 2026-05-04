@@ -1,0 +1,83 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables & secrets
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+user_key
+user_key.pub
+
+# Dataset images, labels, video & archive (large files)
+mmdetection/datasets/minecraft/train/*.jpg
+mmdetection/datasets/minecraft/train/*.png
+mmdetection/datasets/minecraft/val/*.jpg
+mmdetection/datasets/minecraft/val/*.png
+mmdetection/datasets/minecraft/test/*.jpg
+mmdetection/datasets/minecraft/test/*.png
+mmdetection/datasets/minecraft/labels/
+mmdetection/datasets/minecraft/images/
+mmdetection/datasets/minecraft/video.mp4
+mmdetection/datasets/minecraft/*.zip
+
+# Annotations: коммитим JSON в datasets/minecraft/annotations/ (исходные COCO, ~1 MB),
+# но игнорируем дубликаты, которые YOLO/конвертеры могли положить рядом с картинками.
+mmdetection/datasets/minecraft/train/annotations.json
+mmdetection/datasets/minecraft/val/annotations.json
+mmdetection/datasets/minecraft/test/annotations.json
+
+# Model weights
+mmdetection/checkpoints/
+mmdetection/artifacts/fcos/epoch_*.pth
+mmdetection/artifacts/yolo/train/weights/
+*.pth
+*.pt
+
+# Large artifacts
+mmdetection/artifacts/videos/*.mp4
+
+# Auto-created run dirs (ultralytics/mmdet)
+runs/
+wandb/
+
+# Артефакты mmdetection (создаются при работе)
+mmdetection/work_dirs/
+mmdetection/.dev_scripts/
+mmdetection/__pycache__/
+mmdetection/**/__pycache__/
+mmdetection/data/
+mmdetection/outputs/
+
+# Build artifacts (после pip install -e .)
+mmdetection/mmdet.egg-info/
+mmdetection/build/
+
+# Тесты библиотеки — нам не нужны
+mmdetection/tests/
+
+user_key
