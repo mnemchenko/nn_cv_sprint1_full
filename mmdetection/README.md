@@ -1,5 +1,7 @@
 # Детекция персонажей Minecraft: FCOS vs YOLOv8
 
+Repository https://github.com/mnemchenko/nn_cv_sprint1_full
+
 Проект по дообучению и сравнению моделей объектной детекции **FCOS** и **YOLOv8s** на датасете мобов из Minecraft (17 классов).
 
 ## Классы
@@ -46,12 +48,3 @@ mmdetection/
 |--------|-------------|-----------|
 | FCOS | ResNet-50 + FPN, anchor-free | MMDetection |
 | YOLOv8s | CSPDarknet, one-stage | Ultralytics |
-
-## Результаты
-
-| Модель | mAP | mAP@50 | FPS |
-|--------|-----|--------|-----|
-| FCOS | — | — | — |
-| YOLOv8s | — | — | — |
-
-> Заполните таблицу после обучения и оценки моделей.
